@@ -15,6 +15,7 @@
 * Upload this key to the git repo by signing in to the repo account and clicking on "account"
 
 # Connect to Git Repo
+* NOTE: The git clone filepath below will change once this program is accepted for official use.
 * `git clone git@github.com:bekr1039/gitpractice.git /home/<USER_NAME>/Desktop/cf_manager `
 * `cd /home/<USER_NAME>/Desktop/cf_manager`
 * `git config --global push.default matching`
