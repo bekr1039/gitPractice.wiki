@@ -32,4 +32,4 @@ How to prep Pi for CF card usage:
 * Open gitPullManager with `sudo vi /home/<USER_NAME>/Desktop/cf_manager/gitPullManager`
 * Change the two filepaths "file_path" and "command_file" by replacing 'ben' with username
 * Save with `<ESC> :wq <ENTER>` 
-* 
+
