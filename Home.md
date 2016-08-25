@@ -25,11 +25,7 @@
 # Change crontab settings for automatic git pulling
 * Type `crontab -e` in the command terminal and select nano as the default editor
 * At the bottom of the file, create a new line and enter the following command:
-`0 * * * * /home/<USER_NAME>/Desktop/cf_manager/gitPullManager `
+`0 * * * * /home/*/Desktop/cf_manager/gitPullManager `
 * Once finished, type `CTRL-X` -> `Y` -> hit `<ENTER>`
 
-# Edit gitPullManager for use
-* Open gitPullManager with `sudo vi /home/<USER_NAME>/Desktop/cf_manager/gitPullManager`
-* Change the two filepaths "file_path" and "command_file" by replacing 'ben' with username
-* Save with `<ESC> :wq <ENTER>` 
 
