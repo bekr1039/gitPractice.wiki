@@ -2,7 +2,7 @@
 
 **Install Ubuntu Mate 16.04**
 * Go to https://ubuntu-mate.org/raspberry-pi/ and download the image file
-* Unzip file and write the .img file to an SD card. NOTE: This takes ~8GB of data, so use a >8GB SD card.
+* Unzip file and write the .img file to an SD card. NOTE: This takes ~8GB of data, so using an 8GB SD card sometimes doesn't work.
 * Insert SD card into Pi and boot it up
 * Create username and password as desired
 * Set time zone and other preferences accordingly.
