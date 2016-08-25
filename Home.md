@@ -1,4 +1,4 @@
-How to prep Pi for CF card usage:
+#How to prep Pi for CF card usage:
 
 **Install Ubuntu Mate 16.04**
 * Go to https://ubuntu-mate.org/raspberry-pi/ and download the image file
@@ -7,7 +7,7 @@ How to prep Pi for CF card usage:
 * Create username and password as desired
 * Set time zone and other preferences accordingly.
 
-**Once Pi is set up:
+**Once Pi is set up:**
 # Prepare SSH connection
 * Install git by typing into the command terminal: `sudo apt-get install git`
 * Create SSh key with `ssh-keygen -t rsa` and leave all questions blank.
