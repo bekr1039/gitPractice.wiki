@@ -15,12 +15,12 @@ How to prep Pi for CF card usage:
 * Upload this key to the git repo by signing in to the repo account and clicking on "account"
 
 # Connect to Git Repo
-`git clone git@github.com:bekr1039/gitpractice.git /home/<USER_NAME>/Desktop/cf_manager `
-`cd /home/<USER_NAME>/Desktop/cf_manager`
-`git config --global push.default matching`
-`git config --global user.name '[USER_NAME]'`
-`git config --global user.email '[USER_EMAIL]'`
-`git pull`
+* `git clone git@github.com:bekr1039/gitpractice.git /home/<USER_NAME>/Desktop/cf_manager `
+* `cd /home/<USER_NAME>/Desktop/cf_manager`
+* `git config --global push.default matching`
+* `git config --global user.name '[USER_NAME]'`
+* `git config --global user.email '[USER_EMAIL]'`
+* `git pull`
 
 # Change crontab settings for automatic git pulling
 * Type `crontab -e` in the command terminal and select nano as the default editor
