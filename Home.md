@@ -16,8 +16,8 @@
 
 # Connect to Git Repo
 * NOTE: The git clone filepath below will change once this program is accepted for official use.
-* `git clone git@github.com:bekr1039/gitpractice.git /home/<USER_NAME>/Desktop/cf_manager `
-* `cd /home/<USER_NAME>/Desktop/cf_manager`
+* `git clone ssh://cfcreate@staging.watermillsupport.com/home/cfcreate/CF_Creation/ /home/*/Desktop/cf_manager/cf_repo `
+* `cd /home/<USER_NAME>/Desktop/cf_manager/cf_repo`
 * `git config --global push.default matching`
 * `git config --global user.name '[USER_NAME]'`
 * `git config --global user.email '[USER_EMAIL]'`
